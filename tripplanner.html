@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trip Planner</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="overlay">
+        <div class="container">
+            <h1 class="heading">My Trip Planner</h1>
+            <div class="form-container">
+                <input type="text" id="destination-input" placeholder="Enter destination" class="input-field">
+                <input type="date" id="date-input" class="input-field">
+                <input type="number" id="duration-input" placeholder="Duration (days)" class="input-field">
+                <input type="number" id="budget-input" placeholder="Budget ($)" class="input-field">
+                <textarea id="notes-input" placeholder="Enter trip notes..." class="input-field"></textarea>
+                <button id="add-trip-btn" class="btn">Add Trip</button>
+            </div>
+            <div class="trip-list" id="trip-list"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
